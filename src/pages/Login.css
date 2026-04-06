@@ -1,0 +1,24 @@
+.login-wrapper { display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
+.login-card { background: white; padding: 40px 32px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); width: 100%; max-width: 400px; }
+.icon-header { display: flex; justify-content: center; margin-bottom: 16px; }
+.book-icon { color: #3b82f6; }
+.login-card h2 { text-align: center; margin: 0 0 8px 0; color: #1e293b; font-size: 24px; font-weight: 700; }
+.subtitle { text-align: center; color: #64748b; margin: 0 0 24px 0; font-size: 14px; }
+.role-selector-label { font-size: 13px; font-weight: 600; color: #475569; margin-bottom: 8px; }
+.role-selector { display: flex; gap: 12px; margin-bottom: 24px; }
+.role-btn { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 0; background: white; border: 1px solid #e2e8f0; border-radius: 12px; cursor: pointer; transition: all 0.2s; color: #64748b; font-weight: 600; font-size: 14px; }
+.role-btn:hover { background-color: #f8fafc; }
+.role-btn.active { border: 2px solid #3b82f6; background-color: #eff6ff; color: #1e293b; }
+.role-btn.active .role-icon { color: #3b82f6; }
+.input-group { margin-bottom: 16px; }
+.input-group label { display: block; font-size: 13px; font-weight: 600; color: #475569; margin-bottom: 6px; }
+.input-wrapper { position: relative; display: flex; align-items: center; }
+.input-icon { position: absolute; left: 12px; color: #94a3b8; }
+.input-icon-right { position: absolute; right: 12px; color: #94a3b8; cursor: pointer; }
+.input-wrapper input { width: 100%; padding: 12px 36px; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 14px; outline: none; transition: 0.2s; }
+.input-wrapper input:focus { border-color: #3b82f6; }
+.form-options { display: flex; justify-content: space-between; align-items: center; margin: 16px 0 24px 0; }
+.checkbox-label { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #64748b; cursor: pointer; }
+.forgot-link { font-size: 13px; color: #3b82f6; text-decoration: none; font-weight: 600; }
+.submit-btn { width: 100%; padding: 14px; background: #3b82f6; color: white; border: none; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; transition: 0.2s; }
+.submit-btn:hover { background: #2563eb; }

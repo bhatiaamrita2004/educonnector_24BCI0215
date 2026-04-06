@@ -1,0 +1,144 @@
+.Amrita-24BCI0215 { max-width: 1200px; margin: 0 auto; padding: 24px; height: 100vh; display: flex; flex-direction: column; }
+.portal-grid { display: grid; grid-template-columns: 1fr; gap: 24px; flex: 1; overflow: hidden; }
+@media (min-width: 768px) { .portal-grid { grid-template-columns: 320px 1fr; } }
+.sidebar { display: flex; flex-direction: column; padding: 16px; overflow: hidden; }
+.search-box { position: relative; margin-bottom: 16px; }
+.search-icon { position: absolute; left: 12px; top: 10px; color: #94a3b8; }
+.search-box input { width: 100%; padding: 10px 10px 10px 36px; border-radius: 12px; border: 1px solid #e2e8f0; background: #f8fafc; outline: none; }
+.teacher-list { flex: 1; overflow-y: auto; padding-right: 4px; }
+.teacher-item { padding: 16px; border-radius: 12px; border: 1px solid transparent; cursor: pointer; transition: all 0.2s; margin-bottom: 8px; }
+.teacher-item:hover { background: #f8fafc; }
+.teacher-item.selected { border-color: #22c55e; background: #f0fdf4; }
+.teacher-info-row { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+.teacher-name { font-size: 14px; font-weight: 700; color: #1e293b; }
+.teacher-subject { font-size: 12px; color: #64748b; }
+.teacher-rating { font-size: 12px; font-weight: 700; color: #eab308; }
+.teacher-status { display: flex; align-items: center; font-size: 12px; font-weight: 600; gap: 6px; }
+.text-green { color: #16a34a; } .text-red { color: #dc2626; }
+.main-content { display: flex; flex-direction: column; gap: 20px; overflow-y: auto; }
+.teacher-header-card { display: flex; justify-content: space-between; align-items: center; }
+.main-teacher-name { font-size: 24px; font-weight: 700; color: #1e293b; }
+.main-teacher-details { color: #64748b; font-size: 14px; margin-top: 4px; }
+.join-queue-btn { display: flex; align-items: center; gap: 8px; background: #facc15; color: #713f12; padding: 10px 20px; border-radius: 12px; font-weight: 700; border: none; cursor: pointer; transition: 0.2s; }
+.join-queue-btn:hover { background: #eab308; }
+.booking-card { background: #f0fdf4; border-color: #bbf7d0; }
+.form-title { display: flex; align-items: center; gap: 8px; color: #166534; margin-bottom: 16px; font-size: 16px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.form-group label { display: block; font-size: 12px; font-weight: 700; color: #166534; margin-bottom: 6px; }
+.form-group select, .form-group textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbf7d0; outline: none; background: white; }
+.form-actions { display: flex; gap: 12px; margin-top: 20px; }
+.btn-primary { flex: 1; background: #22c55e; color: white; padding: 12px; border: none; border-radius: 10px; font-weight: 700; cursor: pointer; transition: 0.2s; }
+.btn-primary:hover { background: #16a34a; }
+.suggestions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.suggestion-card { padding: 16px; border-radius: 16px; display: flex; align-items: center; gap: 16px; }
+.best-time { background: #eff6ff; border: 1px solid #bfdbfe; } .best-time .sugg-icon { color: #3b82f6; }
+.next-free { background: #fffbeb; border: 1px solid #fde047; } .next-free .sugg-icon { color: #eab308; }
+.sugg-label { display: block; font-size: 12px; font-weight: 700; color: #64748b; text-transform: uppercase; }
+.sugg-value { font-size: 16px; font-weight: 700; color: #1e293b; }
+/* ... Keep existing StudentPortal.css content ... */
+
+/* Add these to the end of StudentPortal.css */
+.table-container { overflow-x: auto; margin-bottom: 16px;}
+.schedule-table { width: 100%; border-collapse: collapse; text-align: center; }
+.schedule-table th { padding: 12px; color: #64748b; font-weight: 600; font-size: 14px; }
+.schedule-table td { padding: 8px; border-top: 1px solid #f1f5f9; transition: background 0.2s; }
+.schedule-table td:hover { background: #f8fafc; }
+.time-label { color: #64748b; font-size: 13px; font-weight: 500; text-align: left; }
+.status-pill { width: 40px; height: 24px; margin: 0 auto; border-radius: 6px; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+.pill-green { background-color: #dcfce7; border: 1px solid #bbf7d0; } 
+.pill-red { background-color: #fbfee2; border: 1px solid #fefdca; opacity: 0.6; }
+.selected-pill { border: 2px solid #16a34a; box-shadow: 0 0 0 2px #bbf7d0; transform: scale(1.1); }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.green-dot { background-color: #22c55e; } 
+.red-dot { background-color: #ef6c44; }
+/* ... Keep existing StudentPortal.css content ... */
+
+/* New Additions */
+.table-container { overflow-x: auto; margin-bottom: 16px;}
+.schedule-table { width: 100%; border-collapse: collapse; text-align: center; }
+.schedule-table th { padding: 12px; color: #64748b; font-weight: 600; font-size: 14px; }
+.schedule-table td { padding: 8px; border-top: 1px solid #f1f5f9; transition: background 0.2s; }
+.schedule-table td:hover { background: #f8fafc; }
+.time-label { color: #64748b; font-size: 13px; font-weight: 500; text-align: left; }
+.status-pill { width: 40px; height: 24px; margin: 0 auto; border-radius: 6px; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+.pill-green { background-color: #dcfce7; border: 1px solid #bbf7d0; } 
+.pill-red { background-color: #fee2e2; border: 1px solid #fefdca; opacity: 0.6; }
+.selected-pill { border: 2px solid #16a34a; box-shadow: 0 0 0 2px #bbf7d0; transform: scale(1.1); }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.green-dot { background-color: #22c55e; } 
+.red-dot { background-color: #ef6c44; }
+
+.legend { display: flex; gap: 16px; margin-top: 12px; font-size: 12px; color: #64748b; justify-content: center; }
+.legend span { display: flex; align-items: center; gap: 6px; }
+
+.queue-token-card { background: #fef9c3; border: 2px solid #fde047; padding: 20px; border-radius: 16px; display: flex; align-items: center; gap: 20px; }
+.token-icon { background: #fef08a; padding: 12px; border-radius: 12px; }
+.token-details { display: flex; flex-direction: column; gap: 4px; }
+.token-label { font-size: 14px; font-weight: 600; color: #854d0e; }
+.token-number { font-size: 24px; font-weight: 700; color: #a16207; margin-bottom: 4px; }
+.token-wait { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #854d0e; font-weight: 500;}
+
+.success-banner { background: #dcfce7; border: 2px solid #bbf7d0; padding: 24px; border-radius: 16px; text-align: center; color: #166534; }
+.confetti { font-size: 32px; display: block; margin-bottom: 8px; }
+.success-banner h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+.success-banner p { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+.success-subtext { font-size: 13px; color: #15803d; }
+
+.lunch-row { background: #f8fafc; color: #64748b; font-weight: 600; font-size: 13px; padding: 8px; text-align: center !important; }
+/* ... Keep existing StudentPortal.css content ... */
+
+/* Call Notification Modal Styles */
+.call-modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.call-modal-content {
+  background: white;
+  padding: 40px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 90%;
+  transform: translateY(0);
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.call-bell-icon {
+  width: 80px; height: 80px;
+  background: #dcfce7;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+  animation: ring 2s infinite ease-in-out;
+}
+
+.call-modal-content h2 { font-size: 28px; color: #1e293b; margin-bottom: 8px; }
+.call-desc { font-size: 16px; color: #64748b; margin-bottom: 24px; }
+.call-token-badge {
+  display: inline-block;
+  background: #fef9c3; color: #854d0e;
+  padding: 8px 16px; border-radius: 20px;
+  font-weight: 700; font-size: 14px;
+  margin-bottom: 16px;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes ring {
+  0% { transform: rotate(0); }
+  10% { transform: rotate(15deg); }
+  20% { transform: rotate(-10deg); }
+  30% { transform: rotate(5deg); }
+  40% { transform: rotate(-5deg); }
+  50% { transform: rotate(0); }
+  100% { transform: rotate(0); }
+}
